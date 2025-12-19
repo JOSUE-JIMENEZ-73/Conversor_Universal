@@ -78,6 +78,13 @@ public class conversorVentana extends JFrame {
         panel.add(lblResultado);
 
         add(panel);
+        // Establecer ícono de la ventana
+        try {
+            ImageIcon icono = new ImageIcon(getClass().getResource("/icon/icon2.png"));
+            setIconImage(icono.getImage());
+        } catch (Exception e) {
+            System.err.println("Ícono no encontrado. Continuando sin ícono personalizado.");
+        }
         setVisible(true);
     }
 }
